@@ -7,9 +7,3 @@
 ##技术研究
 
 - [[code reuse|codereuse]]
-
-asdadaasdadsad
-asdasdas
-
-
-afdafdaf
