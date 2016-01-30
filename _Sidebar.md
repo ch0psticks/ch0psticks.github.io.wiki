@@ -4,7 +4,7 @@
 [[知识管理]]
 ##技术研究
 
-  [[code reuse|codereuse]]
+- [[code reuse|codereuse]]
 
 asdadaasdadsad
 asdasdas
