@@ -16,6 +16,7 @@ Welcome to the ch0psticks.github.io wiki!
 ## 编程开发
 
 [[性能计算]]
+
 [[Python开发]]
 
 ## 个人使用
