@@ -6,7 +6,7 @@
 - [[知识管理]]
 
 ##技术研究
-- [[漏洞研究|vulnerablity-analysis]]
+- [[漏洞研究|vulnerability-analysis]]
 - [[code reuse|codereuse]]
 - [[Android相关研究]]
 
