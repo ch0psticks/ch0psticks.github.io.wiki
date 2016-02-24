@@ -9,7 +9,7 @@ Welcome to the ch0psticks.github.io wiki!
 - [[知识管理]]
 
 ##技术研究
-- [[漏洞分析与利用|vulnerability-analysis]]
+- [[漏洞分析与利用|vulnerability--analysis]]
 - [[code reuse|codereuse]]
 - [[Android相关研究]]
 
