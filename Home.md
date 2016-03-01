@@ -6,7 +6,7 @@ Welcome to the ch0psticks.github.io wiki!
 [[软件的使用和技巧]]
 
 ## 方法论
-- [[知识管理]]
+- [[知识管理|knowledge-base]]
 
 ##技术研究
 - [[漏洞分析与利用|vulnerability-analysis]]
