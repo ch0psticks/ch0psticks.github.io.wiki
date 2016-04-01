@@ -12,6 +12,9 @@
 - 中文的部分翻译：http://www.codesec.net/view/199086.html
 
 
+## Python语言学习
+
+- Python进阶：[https://www.gitbook.com/book/eastlakeside/interpy-zh/details](https://www.gitbook.com/book/eastlakeside/interpy-zh/details)
 
 
 # 分析平台
